@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Swift",
+    "brand": "Maruti Suzuki",
+    "price": 560000,
+    "year": 2024,
+    "km": 45800,
+    "fuel": "diesel",
+    "transmission": "manual",
+    "image": "https://res.cloudinary.com/drhu7vrrs/image/upload/v1764054675/Suzuki_Swift__2024__hybrid_DSC_7922_hfslps.jpg",
+    "description": "smoooth operator"
+  },
+  {
+    "id": 2,
+    "title": "Compass",
+    "brand": "Jeep",
+    "price": 680000,
+    "year": 2022,
+    "km": 80000,
+    "fuel": "diesel",
+    "transmission": "manual",
+    "image": "https://res.cloudinary.com/drhu7vrrs/image/upload/v1764056499/images_1_qiwoti.jpg",
+    "description": "Top"
+  }
+]
